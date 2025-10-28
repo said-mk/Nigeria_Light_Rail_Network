@@ -1,0 +1,31 @@
+{
+  "project_title": "Nigeria LRT Network Optimization",
+  "stations_per_state": {
+    "Lagos": ["LA1", "LA2", "LA3"],
+    "Ondo": ["OD1", "OD2", "OD3"],
+    "Edo": ["ED1", "ED2", "ED3"],
+    "Kano": ["KN1", "KN2", "KN3"],
+    "Abuja": ["FC1", "FC2", "FC3"],
+    "Rivers": ["RV1", "RV2", "RV3"],
+    "Kaduna": ["KD1", "KD2", "KD3"],
+    "Enugu": ["EN1", "EN2", "EN3"],
+    "Borno": ["BO1", "BO2", "BO3"],
+    "Bauchi": ["BA1", "BA2", "BA3"]
+  },
+  "route": {
+    "route_order": ["Lagos", "Ondo", "Edo", "Rivers", "Enugu", "Abuja", "Kaduna", "Kano", "Bauchi", "Borno"],
+    "distances_btw_states": [309, 150, 342, 230, 394, 198, 236, 294, 451]
+  },
+  "state_codes": {
+    "Lagos": "LA",
+    "Ondo": "OD",
+    "Edo": "ED",
+    "Kano": "KN",
+    "Abuja": "FC",
+    "Rivers": "RV",
+    "Kaduna": "KD",
+    "Enugu": "EN",
+    "Borno": "BO",
+    "Bauchi": "BA"
+  }
+}
